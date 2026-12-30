@@ -107,17 +107,16 @@ Original attributes include:
     |   |-- Insights/
     |
     |-- 04_Documentation/
-    |   |-- Internship project requirements
-    |   |-- 02_Project_Overview.md
-    |   |-- 03_Data_Dictionary.md
-    |   |-- 04_Project_Objectives.md
-    |   |-- 05_KPI_Definitions.md
-    |   |-- 06_Analysis_Methodology.md
-    |   |-- 07_Business_Recommendations.md
-    |   |-- 08_Data_Quality_Report.md
-    |   |-- 09_Business_Insights.md
-    |   |-- 10_Project_Limitations.md
-    |   |-- 11_Validation_Report.md
+    |   |-- 01_Project_Overview.md
+    |   |-- 02_Data_Dictionary.md
+    |   |-- 03_Project_Objectives.md
+    |   |-- 04_KPI_Definitions.md
+    |   |-- 05_Analysis_Methodology.md
+    |   |-- 06_Business_Recommendations.md
+    |   |-- 07_Data_Quality_Report.md
+    |   |-- 08_Business_Insights.md
+    |   |-- 09_Project_Limitations.md
+    |   |-- 10_Validation_Report.md
     |
     |-- config/
     |   |-- settings.py
