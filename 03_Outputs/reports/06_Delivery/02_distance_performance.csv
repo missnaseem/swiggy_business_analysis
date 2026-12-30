@@ -1,0 +1,5 @@
+Distance_Category,Total_Orders,Average_Delivery_Time,Average_Delivery_Fee,Average_Rating
+0-3 km,3667,29.99,28.64,4.15
+3-6 km,5795,39.62,37.69,4.03
+6-10 km,3488,53.3,50.83,3.86
+Above 10 km,1133,73.32,70.68,3.61

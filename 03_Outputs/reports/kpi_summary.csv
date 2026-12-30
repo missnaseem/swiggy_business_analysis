@@ -1,0 +1,26 @@
+KPI,Value
+Total Orders,15000.0
+Total Customers,12981.0
+Total Cities,10.0
+Total Restaurants,40.0
+Total Food Categories,10.0
+Total Order Value,9178830.26
+Average Order Value,611.92
+Median Order Value,558.46
+Delivered Order Value,8628691.75
+Average Delivery Time,43.21
+Average Customer Rating,3.99
+Average Delivery Distance,5.28
+Total Recorded Discount,424358.12
+Average Discount,28.29
+Average Delivery Fee,41.28
+Delivered Orders,14083.0
+Cancelled Orders,697.0
+Returned Orders,220.0
+Delivery Success Rate (%),93.89
+Cancellation Rate (%),4.65
+Return Rate (%),1.47
+Repeat Customers,1851.0
+Repeat Customer Rate (%),14.26
+Orders per Customer,1.16
+Discounted Order Rate (%),35.17

@@ -1,0 +1,11 @@
+City,Delivered_Orders,Average_Delivery_Time,Median_Delivery_Time,Average_Distance,Average_Rating,Average_Delivery_Fee
+Lucknow,1424,43.77,42.0,5.32,3.96,41.34
+Chennai,1376,43.59,42.0,5.46,3.99,41.95
+Hyderabad,1482,43.41,42.0,5.34,3.98,41.45
+Bengaluru,1374,43.32,41.0,5.27,3.99,40.99
+Kolkata,1401,43.24,42.0,5.29,3.99,41.51
+Pune,1425,43.21,42.0,5.17,3.99,40.96
+Ahmedabad,1418,43.12,41.0,5.25,3.99,40.93
+Delhi,1376,42.97,41.5,5.22,3.97,40.71
+Mumbai,1409,42.74,41.0,5.25,3.99,41.18
+Jaipur,1398,42.71,41.0,5.25,4.01,41.38

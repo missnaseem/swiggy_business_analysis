@@ -1,0 +1,31 @@
+City,Restaurant_Name,Total_Orders,Rank
+Ahmedabad,Punjabi Tadka,80,1
+Ahmedabad,Delhi Darbar,65,2
+Ahmedabad,Golden Chopsticks,65,3
+Bengaluru,Biryani Hub,67,1
+Bengaluru,Punjabi Tadka,63,2
+Bengaluru,The Curry House,60,3
+Chennai,Punjabi Tadka,63,1
+Chennai,The Curry House,62,2
+Chennai,Shahi Rasoi,57,3
+Delhi,Dum Biryani,71,1
+Delhi,Hyderabadi House,56,2
+Delhi,The Curry House,54,3
+Hyderabad,Shahi Rasoi,66,1
+Hyderabad,Punjabi Tadka,64,2
+Hyderabad,Biryani Blues,60,3
+Jaipur,The Curry House,65,1
+Jaipur,Shahi Rasoi,63,2
+Jaipur,Delhi Darbar,59,3
+Kolkata,Delhi Darbar,61,1
+Kolkata,The Curry House,59,2
+Kolkata,Shahi Rasoi,58,3
+Lucknow,Shahi Rasoi,76,1
+Lucknow,Punjabi Tadka,70,2
+Lucknow,Delhi Darbar,69,3
+Mumbai,Punjabi Tadka,76,1
+Mumbai,Delhi Darbar,63,2
+Mumbai,South Spice,56,3
+Pune,Shahi Rasoi,65,1
+Pune,Delhi Darbar,64,2
+Pune,The Curry House,64,3

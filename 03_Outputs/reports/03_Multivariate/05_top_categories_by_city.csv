@@ -1,0 +1,31 @@
+City,Food_Category,Total_Orders,Rank
+Ahmedabad,North Indian,257,1
+Ahmedabad,Chinese,207,2
+Ahmedabad,Biryani,186,3
+Bengaluru,North Indian,212,1
+Bengaluru,Biryani,195,2
+Bengaluru,South Indian,183,3
+Chennai,North Indian,236,1
+Chennai,Biryani,189,2
+Chennai,Chinese,172,3
+Delhi,Biryani,213,1
+Delhi,North Indian,205,2
+Delhi,Chinese,161,3
+Hyderabad,North Indian,245,1
+Hyderabad,Biryani,221,2
+Hyderabad,South Indian,180,3
+Jaipur,North Indian,236,1
+Jaipur,South Indian,195,2
+Jaipur,Biryani,185,3
+Kolkata,North Indian,235,1
+Kolkata,Biryani,201,2
+Kolkata,South Indian,189,3
+Lucknow,North Indian,280,1
+Lucknow,South Indian,205,2
+Lucknow,Biryani,195,3
+Mumbai,North Indian,240,1
+Mumbai,Biryani,208,2
+Mumbai,South Indian,204,3
+Pune,North Indian,256,1
+Pune,Chinese,194,2
+Pune,Biryani,193,3

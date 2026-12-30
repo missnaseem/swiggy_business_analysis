@@ -1,0 +1,4 @@
+Variable_1,Variable_2,Pearson_Correlation
+Order_Value,Delivery_Time,-0.0003
+Delivery_Time,Rating,-0.3892
+Distance_km,Delivery_Time,0.8358
