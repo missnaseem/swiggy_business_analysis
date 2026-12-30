@@ -246,7 +246,7 @@ Statistical outliers were detected using the Interquartile Range method and pres
 
 ### Clone the Repository
 
-    git clone [https://github.com/missnaseem/swiggy_business_analysis](https://github.com/missnaseem/swiggy_business_analysis)
+    git clone [https://github.com/missnaseem/swiggy_business_analysis]
 
 Navigate to the cloned project directory.
 
