@@ -1,5 +1,7 @@
 # Swiggy Food Delivery Data Analysis Using Python
 
+**NAME** - SABOORA NASEEM | **TOOL USED** - PYTHON , PANDAS , NUMPY , MATPLOTLIB , SEABORN
+
 ### End-to-End Business Analytics | Exploratory Data Analysis | Customer Intelligence | Operational Performance
 
 ## Project Overview
